@@ -1,0 +1,142 @@
+body{
+    background: linear-gradient(to bottom , rgb(58, 0, 50), black) no-repeat center;
+    width: 100%;
+    height: 100vh;
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+    margin: 0;
+    padding: 0;
+    color: rgb(1, 147, 167);
+    background-attachment: fixed;
+}
+.headerBox {
+    
+    width: 100%;
+    height: 200px;
+    display: flex;
+    justify-content: center;
+}
+header{
+    background-color: rgba(255, 255, 255, 0.1);
+    border: 2px solid wheat;
+    width: fit-content;
+    display: flex;
+    padding: 0 10px;
+    align-items: center;
+    justify-content: center;
+    border-radius: 20px;
+    backdrop-filter: blur(10px);
+    -webkit-backdrop-filter: blur(10px);
+    box-shadow: 0 5px 40px rgba(0, 57, 73, 0.359);
+
+    margin-top: 30px;
+    position: fixed;
+    z-index: 1;
+    transition: all 0.3s ease;
+}
+
+ header span{
+    color: rgb(255, 255, 255);
+    background-color: rgb(1, 147, 167);
+    padding: 5px;
+    border-radius: 10px;
+    cursor: pointer;
+}
+header ul{
+    display: flex;
+    list-style: none;
+    font-size: 20px;
+    gap: 15px;
+    margin-right: 10px;
+    vertical-align:middle;
+
+}
+header a{
+    text-decoration: none;
+    color: wheat;
+    transition: all 0.3s ease;
+}
+header:hover{
+     box-shadow: 10px 10px 50px rgba(0, 0, 0, 0.553);
+}
+header a:hover{
+     color: black;
+    background-color: aqua;
+    padding: 5px;
+    border-radius: 10px;
+}
+
+
+main section{
+    margin: 40px;
+    background-color: rgba(0, 58, 58, 0.2);
+    padding: 20px;
+    display: flex;
+    gap: 20px;
+    width: 60%;
+    border-radius: 30px;
+    transition: all 0.3s ease;
+}
+.About h1{
+    font-size: 35px;
+    margin-top: 10px;
+    letter-spacing: 1.2px;
+    color: aqua;
+}
+.About i{
+    font-size: 80px;
+    margin: -15px;
+    color: cyan;
+}
+.About .text{
+    width: 60%;
+   
+}
+.About text p{
+    line-height: 1.6;
+}
+
+main section:hover{
+     box-shadow: 5px 5px 20px rgba(0, 0, 0, 0.553);
+}
+main section h1{
+    color: cyan;
+    font-size: 35px;
+    letter-spacing: 1.6px;
+}
+.skilles ul{
+    list-style: square;
+}
+.skilles li{
+    font-size: 22px;
+    transition: all 0.3s ease;
+}
+.skilles li:hover{
+    color: cyan;
+}
+
+.Projects p{
+    font-size: 22px;
+}
+.Projects a{
+    text-decoration: none;
+    color: aqua;
+}
+.Contact p{
+    font-size: 22px;
+}
+.Contact ul{
+    gap: 10px;
+}
+.Contact li{
+    transition: all 0.3s ease;
+}
+.Contact li:hover{
+    color: aqua;
+}
+
+footer{
+    background-color: rgba(83, 0, 92, 0.315);
+    width: 100%;
+    text-align: center;
+    padding: 2px 0;
+}
